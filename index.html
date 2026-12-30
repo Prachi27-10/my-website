@@ -2,29 +2,124 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My First Website</title>
+    <title>Food Corner</title>
+
     <style>
         body {
-            background-color: lightblue;
-            text-align: center;
+            margin: 0;
             font-family: Arial;
-            padding: 50px;
+            background-color: lightyellow;
         }
 
-        h1 {
-            color: darkblue;
+        header, footer {
+            background-color: darkred;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+        }
+
+        .banner {
+            background-color: orange;
+            color: white;
+            text-align: center;
+            padding: 35px;
+        }
+
+        .menu {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .items {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .food {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 180px;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
         }
     </style>
 </head>
 
 <body>
 
-    <h1>Welcome to My Website</h1>
+<header>
+    <h1>FOOD CORNER</h1>
+    <p>Delicious Food, Happy Mood!</p>
+</header>
 
-    <p>This is my first live website using GitHub Pages.</p>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+</nav>
 
-    <h2>About Me</h2>
-    <p>I am a student learning web development.</p>
+<div class="banner" id="home">
+    <h2>Welcome to Food Corner</h2>
+    <p>Enjoy Fresh and Tasty Food!</p>
+    <button onclick="location.href='#menu'">Order Now</button>
+</div>
+
+<div class="menu" id="menu">
+    <h2>Our Food Menu</h2>
+
+    <div class="items">
+        <div class="food">
+            <h3>Pizza</h3>
+            <p>Cheesy and tasty pizza</p>
+            <h4>Rs.199</h4>
+            <button onclick="alert('Pizza selected!')">Order</button>
+        </div>
+
+        <div class="food">
+            <h3>Burger</h3>
+            <p>Fresh and delicious burger</p>
+            <h4>Rs.99</h4>
+            <button onclick="alert('Burger selected!')">Order</button>
+        </div>
+
+        <div class="food">
+            <h3>French Fries</h3>
+            <p>Crispy golden fries</p>
+            <h4>Rs.79</h4>
+            <button onclick="alert('Fries selected!')">Order</button>
+        </div>
+    </div>
+</div>
+
+<div class="menu" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: foodcorner@gmail.com</p>
+</div>
+
+<footer>
+    <p>Food Corner | 2026</p>
+</footer>
 
 </body>
 </html>
